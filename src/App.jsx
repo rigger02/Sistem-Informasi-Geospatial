@@ -373,7 +373,7 @@ function LoginScreen({ onLogin }) {
         <label className="field-label">Username
           <input value={username} onChange={(e) => { setUsername(e.target.value.toUpperCase()); setError(''); }} autoCapitalize="characters" autoComplete="username" placeholder="Masukan Username" required />
         </label>
-        <div className="actor-code-list"><span><b>RE</b> Risk Engineering</span><span><b>UW</b> Underwriter</span><span><b>CO</b> Claim Officer</span><span><b>SV</b> Surveyor</span><span><b>ADJ</b> Adjuster</span><span><b>TC</b> Tertanggung</span><span><b>SA</b> System Administrator</span></div>
+        {/* <div className="actor-code-list"><span><b>RE</b> Risk Engineering</span><span><b>UW</b> Underwriter</span><span><b>CO</b> Claim Officer</span><span><b>SV</b> Surveyor</span><span><b>ADJ</b> Adjuster</span><span><b>TC</b> Tertanggung</span><span><b>SA</b> System Administrator</span></div> */}
         <label className="field-label">Password
           <input type="password" value={password} onChange={(e) => { setPassword(e.target.value); setError(''); }} autoComplete="current-password" placeholder="Masukkan password" required />
         </label>
